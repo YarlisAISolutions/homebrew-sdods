@@ -1,7 +1,7 @@
 # SDODS Homebrew tap
 
 ```bash
-brew install siri1410/sdods/sdods
+brew install yarlisaisolutions/sdods/sdods
 ```
 
 BDD test automation for UI, API and hybrid flows — <https://sdods.com>.
